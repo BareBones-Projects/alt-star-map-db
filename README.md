@@ -11,13 +11,13 @@ ALT-SIGNATURE-END:ALT_HEADER_SIGNED -->
 
 # alt-star-map-db
 
-Cyclus Milky Way Map - 1:50,000 Scale - Black & White Wireframe Locked
+Cyclus Milky Way Map - 1:50,000 Scale - Black & White Wireframe
 
 ## BareBones-Projects/alt-star-map-db
 
 ### Current Build: BATCH 1-6 DONE - 45,000 bodies (15k stars / 15k planets / 15k moons) - 0-2500 ly
 
-### Theme: BLACK & WHITE WIREFRAME LOCKED 🔒
+### Theme: BLACK & WHITE WIREFRAME CHROMATIC
 - Background: #000 black
 - Foreground: #fff white wireframe only
 - Crosshair stars, box planets, grid toggle
@@ -64,10 +64,6 @@ Open `viewers/index.html` in browser - drag to rotate, scroll zoom, [W] wirefram
 
 ## License
 MIT - BareBones Projects
-
-## // ALT Database integration
-
-The canonical hub is [BareBones-Projects/ALT-Database](https://github.com/BareBones-Projects/ALT-Database). This repository retains its existing map viewer and release assets. Read-only canonical star snapshots can be exported with `python scripts/fetch_alt_database.py --base http://127.0.0.1:8090`. See `integrations/README.md`. This adapter does not import 45,000 bodies automatically; CSV provenance/coordinate validation is required first.
 
 ## Cyclus to ALT-Database: verified status (2026-11-07)
 
